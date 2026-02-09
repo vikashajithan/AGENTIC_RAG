@@ -1,0 +1,39 @@
+COMPANY KNOWLEDGE BASE - ACME CORPORATION
+
+About ACME Corporation:
+ACME Corporation is a leading technology company founded in 2010, specializing in artificial intelligence and machine learning solutions. Our headquarters is located in San Francisco, California, with offices in New York, London, and Tokyo.
+
+Products and Services:
+1. ACME AI Platform - An enterprise-grade AI platform for building and deploying machine learning models
+2. ACME Analytics - Advanced data analytics and visualization tools
+3. ACME Cloud - Secure cloud infrastructure for AI workloads
+4. ACME Consulting - Expert AI consulting services for businesses
+
+Company Values:
+- Innovation: We constantly push the boundaries of what's possible with AI
+- Integrity: We operate with honesty and transparency
+- Customer Focus: Our customers' success is our success
+- Collaboration: We believe in the power of teamwork
+
+Key Achievements:
+- 2015: Launched our flagship AI Platform
+- 2018: Reached 1 million users worldwide
+- 2020: Named "Best AI Company" by Tech Magazine
+- 2023: Expanded to 25 countries globally
+
+Contact Information:
+- Email: info@acmecorp.com
+- Phone: +1-555-0123
+- Support: support@acmecorp.com
+- Sales: sales@acmecorp.com
+
+Working Hours:
+Monday to Friday: 9:00 AM - 6:00 PM PST
+Customer Support: 24/7 available
+
+Pricing:
+- Basic Plan: $99/month
+- Professional Plan: $299/month
+- Enterprise Plan: Custom pricing
+
+Our mission is to democratize AI and make it accessible to businesses of all sizes.
