@@ -40,7 +40,7 @@ streamlit run agentic_rag_chatbot.py
 ## 🔑 Setup
 
 1. **Launch the app** - The app will open in your browser
-2. **Enter API Keys** - Add your Groq API Key and SerpAPI Key in the sidebar
+2. **Enter API Keys** - Add your Groq API Key and SerpAPI Key in .env file
 3. **Upload Knowledge Base** (Optional) - Upload a .txt file with your custom knowledge
 4. **Initialize** - Click the initialization button
 5. **Start Chatting!** - Ask questions and get intelligent responses
@@ -136,18 +136,5 @@ The current version doesn't maintain conversation history in the agent. To add:
 memory = ConversationBufferMemory(memory_key="chat_history")
 ```
 
-## 📝 License
-
-MIT License - Feel free to use and modify!
-
-## 🤝 Contributing
-
-Contributions welcome! Feel free to submit issues and pull requests.
-
-## 📧 Support
-
-For questions or issues, please open a GitHub issue.
-
----
 
 **Built with ❤️ using LangChain, Streamlit, Groq, and SerpAPI**
